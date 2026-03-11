@@ -1,5 +1,3 @@
-# About Me
-
 Hello, I am **Swarnav Das**, an engineering student focused on building practical software systems and intelligent technology solutions.
 
 I am interested in developing real-world software products that combine **software engineering, automation, and artificial intelligence**.
